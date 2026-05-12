@@ -4,7 +4,7 @@
 
 Este repositorio ha sido diseñado como un *sandbox* de práctica guiado para fortalecer tu pensamiento algorítmico y tu dominio de JavaScript. Si buscas un lugar desafiante, pero con apoyo experto, ¡estás en el lugar correcto!
 
-Soy tu mentor. Mi objetivo es que no solo copies soluciones, sino que entiendas *por qué* y *cuándo* usar cada método de JavaScript.
+El objetivo es que no solo copies soluciones, sino que entiendas *por qué* y *cuándo* usar cada método de JavaScript.
 
 ---
 
